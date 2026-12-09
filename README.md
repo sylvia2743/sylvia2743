@@ -87,6 +87,8 @@ Rather than requiring organizations to adopt comprehensive enterprise systems, w
 
 ## 🔗 Find Me
 
+📩 **Collaboration & Inquiries:** [syl@sylviamotor.com](mailto:syl@sylviamotor.com)
+
 - [bits. lab](https://bits-lab.sylviamotor.com/)
 - [Our Story](https://bits-lab.sylviamotor.com/#story)
 - [Sylvia Motor](https://www.sylviamotor.com/)
