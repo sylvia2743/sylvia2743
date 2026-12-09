@@ -6,9 +6,7 @@
 
 # Hi, I’m Sylvia 👋
 
-**Product Builder · Independent Projects · Digital Workflows**
-
-🌱 Small ideas. Practical tools. Better days.
+**Product Builder | Right-sized Software for Small Organizations**
 
 [![About Sylvia](https://img.shields.io/badge/About%20Sylvia-536B59?style=for-the-badge)](https://www.sylviamotor.com/sylvia)
 [![bits. lab](https://img.shields.io/badge/bits.%20lab-657D52?style=for-the-badge)](https://bits-lab.sylviamotor.com/)
