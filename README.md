@@ -19,7 +19,7 @@
 - 🚀 I’m currently working on **SYLBIE**.
 - 🎬 Media Producer at [Sylvia Motor](https://www.sylviamotor.com/).
 - 🌏 I’m based in Taiwan.
-- 🖥️ See my portfolio at [bits. lab — Original Tools](https://bits-lab.sylviamotor.com/bits-lab/index.html#tools).
+- 🖥️ See my portfolio at [bits. lab — Original Tools](https://bits-lab.sylviamotor.com/bits-lab/index.html#tools:~:text=bits.%20lab%20%E5%B7%A5%E5%85%B7%E7%B3%BB%E5%88%97).
 - 📩 You can contact me at [syl@sylviamotor.com](mailto:syl@sylviamotor.com).
 
 My work focuses on identifying operational friction, translating real-world needs into product requirements, and building lightweight digital solutions that balance functionality, usability, cost, and maintainability.
