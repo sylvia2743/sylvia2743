@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./12BF8395-7DC7-4564-98DE-B4EB34B3E559.gif" alt="Sylvia's pixel art workspace" width="506" />
+</p>
+
 <div align="center">
 
 # Hi, I’m Sylvia 👋
