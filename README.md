@@ -16,8 +16,6 @@
 
 ---
 
-I turn everyday workflow problems into practical digital products.
-
 My work focuses on identifying operational friction, translating real-world needs into product requirements, and building lightweight digital solutions that balance functionality, usability, cost, and maintainability.
 
 ## 🌱 What I Do
