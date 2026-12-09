@@ -68,3 +68,4 @@ Rather than requiring organizations to adopt comprehensive enterprise systems, w
 - [bits. lab](https://bits-lab.sylviamotor.com/)
 - [Our Story](https://bits-lab.sylviamotor.com/#story)
 - [Sylvia Motor](https://www.sylviamotor.com/)
+- [About Sylvia](https://www.sylviamotor.com/sylvia)
