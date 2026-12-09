@@ -26,11 +26,9 @@ My work focuses on identifying operational friction, translating real-world need
 
 ## 🌱 What I Do
 
-Through **bits. lab**, an independent product lab under SYLBIE, I focus on lightweight digital products, practical workflow solutions, and independent side projects.
+I focus on lightweight digital products, practical workflow solutions, and independent side projects.
 
 ### 🧩 Right-sized Software
-
-We believe useful digital capabilities should not be limited to organizations with substantial financial or technical resources.
 
 Through lightweight architecture, thoughtful product design, and appropriate feature selection, we explore how individuals and small organizations can access the tools they need while keeping financial, time, and maintenance costs manageable.
 
