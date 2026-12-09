@@ -28,8 +28,6 @@ We believe useful digital capabilities should not be limited to organizations wi
 
 Through lightweight architecture, thoughtful product design, and appropriate feature selection, we explore how individuals and small organizations can access the tools they need while keeping financial, time, and maintenance costs manageable.
 
-**Our goal is not to build software with the most features, but to build software with the right features.**
-
 ### Our Principles
 
 ![Product strategy](https://img.shields.io/badge/Product%20Strategy-E5EBDD?style=flat-square)
