@@ -1,14 +1,28 @@
-# Hi, I’m Sylvia
+<div align="center">
+
+# Hi, I’m Sylvia 👋
+
+**Product Builder · Independent Projects · Digital Workflows**
+
+🌱 Small ideas. Practical tools. Better days.
+
+[![About Sylvia](https://img.shields.io/badge/About%20Sylvia-536B59?style=for-the-badge)](https://www.sylviamotor.com/sylvia)
+[![bits. lab](https://img.shields.io/badge/bits.%20lab-657D52?style=for-the-badge)](https://bits-lab.sylviamotor.com/)
+[![Sylvia Motor](https://img.shields.io/badge/Sylvia%20Motor-526C87?style=for-the-badge)](https://www.sylviamotor.com/)
+
+</div>
+
+---
 
 I turn everyday workflow problems into practical digital products.
 
 My work focuses on identifying operational friction, translating real-world needs into product requirements, and building lightweight digital solutions that balance functionality, usability, cost, and maintainability.
 
-## What I Do
+## 🌱 What I Do
 
 Through **bits. lab**, an independent product lab under SYLBIE, I focus on lightweight digital products, practical workflow solutions, and independent side projects.
 
-### Right-sized Software
+### 🧩 Right-sized Software
 
 We believe useful digital capabilities should not be limited to organizations with substantial financial or technical resources.
 
@@ -18,6 +32,12 @@ Through lightweight architecture, thoughtful product design, and appropriate fea
 
 ### Our Principles
 
+![Product strategy](https://img.shields.io/badge/Product%20Strategy-E5EBDD?style=flat-square)
+![UX design](https://img.shields.io/badge/UX%20Design-E5EBDD?style=flat-square)
+![Workflow design](https://img.shields.io/badge/Workflow%20Design-E2E8EF?style=flat-square)
+![Product validation](https://img.shields.io/badge/Product%20Validation-E2E8EF?style=flat-square)
+
+
 - **Right-sized Features** — Focus on what users actually need.
 - **Lightweight by Design** — Reduce unnecessary complexity.
 - **Sustainable Cost** — Balance financial, time, and operational resources.
@@ -25,7 +45,7 @@ Through lightweight architecture, thoughtful product design, and appropriate fea
 - **Engineering Integrity** — Prioritize reliability, security, and maintainability.
 - **Modular Solutions** — Enable gradual adoption according to actual needs.
 
-## How We Work
+## 🤝 How We Work
 
 **Product Builder × Engineering Partner**
 
@@ -40,22 +60,22 @@ bits. lab is primarily driven by independent exploration, practical problem-solv
 
 We remain open to meaningful collaboration, product adoption, technical exchange, and integration opportunities.
 
-## Lightweight Digital Transformation
+## 🛠️ Lightweight Digital Transformation
 
 We explore practical digital solutions for small businesses, retail stores, independent studios, and small teams.
 
 | Application | Product |
 |---|---|
-| Mobility and travel planning | MOVE |
-| Daily tasks, delegation, and reminders | OWE |
-| Personal and team scheduling | SHIFT Roster |
-| Shared calendars and collaboration | SHIFT Together |
-| Retail product and inventory management | GEMO |
-| Retail promotion calculations | DEAL |
+| 🗺️ Mobility and travel planning | **MOVE** |
+| 📝 Daily tasks, delegation, and reminders | **OWE** |
+| 📅 Personal and team scheduling | **SHIFT Roster** |
+| 🤝 Shared calendars and collaboration | **SHIFT Together** |
+| 📦 Retail product and inventory management | **GEMO** |
+| 🧮 Retail promotion calculations | **DEAL** |
 
 Rather than requiring organizations to adopt comprehensive enterprise systems, we explore modular solutions that can be introduced according to actual operational needs and product readiness.
 
-## Brand Ecosystem
+## 🌐 Brand Ecosystem
 
 | Brand | Focus |
 |---|---|
@@ -63,9 +83,19 @@ Rather than requiring organizations to adopt comprehensive enterprise systems, w
 | SYLBIE Studio | Brand Strategy & Integrated Marketing |
 | bits. lab | Independent Product Lab & Right-sized Software |
 
-## Links
+## 🔗 Find Me
 
 - [bits. lab](https://bits-lab.sylviamotor.com/)
 - [Our Story](https://bits-lab.sylviamotor.com/#story)
 - [Sylvia Motor](https://www.sylviamotor.com/)
 - [About Sylvia](https://www.sylviamotor.com/sylvia)
+
+---
+
+<div align="center">
+
+**Small Teams. Bigger Possibilities.**
+
+*Explore · Build · Evolve*
+
+</div>
