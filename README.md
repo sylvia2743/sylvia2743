@@ -16,6 +16,11 @@
 
 ---
 
+- 🚀 I’m currently working on **SYLBIE**.
+- 🌏 I’m based in Taiwan.
+- 🖥️ See my portfolio at [bits. lab — Original Tools](https://bits-lab.sylviamotor.com/#tools).
+- 📩 You can contact me at [syl@sylviamotor.com](mailto:syl@sylviamotor.com).
+
 My work focuses on identifying operational friction, translating real-world needs into product requirements, and building lightweight digital solutions that balance functionality, usability, cost, and maintainability.
 
 ## 🌱 What I Do
