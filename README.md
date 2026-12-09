@@ -1,145 +1,70 @@
 # Hi, I’m Sylvia
 
-**Product Strategy · Workflow Design · Digital Operations**
+I turn everyday workflow problems into practical digital products.
 
-I turn everyday workflow problems into practical digital tools.
+My work focuses on identifying operational friction, translating real-world needs into product requirements, and building lightweight digital solutions that balance functionality, usability, cost, and maintainability.
 
-My work focuses on identifying operational friction, translating real-world needs into product requirements, and coordinating the process from concept to testing. Through bits. lab, I explore how lightweight tools can help individuals and small teams simplify repetitive work without the complexity of traditional enterprise systems.
+## What I Do
 
-## Professional Focus
+Through **bits. lab**, an independent product lab under SYLBIE, I focus on lightweight digital products, practical workflow solutions, and independent side projects.
 
-My role centers on **product strategy, workflow architecture, and product ownership**. I define the problem, plan the experience, coordinate technical implementation, and decide what to improve next.
+### Right-sized Software
 
-- **Product strategy and planning:** Problem discovery, requirements definition, feature prioritization, and acceptance criteria.
-- **Workflow and system design:** Information architecture, UI/UX planning, and clear interactions grounded in everyday work.
-- **Cross-functional coordination:** Working with engineers and development tools to turn requirements into usable products.
-- **Acceptance testing and quality assurance:** Reviewing functionality, usability, reliability, and expected behavior.
-- **Product iteration and digital operations:** Using feedback and testing results to guide ongoing improvements.
+We believe useful digital capabilities should not be limited to organizations with substantial financial or technical resources.
 
-## About bits. lab
+Through lightweight architecture, thoughtful product design, and appropriate feature selection, we explore how individuals and small organizations can access the tools they need while keeping financial, time, and maintenance costs manageable.
 
-*Small tools. Better days.*
+**Our goal is not to build software with the most features, but to build software with the right features.**
 
-**bits. lab** is the home for our original lightweight digital tools and workflow solutions. It focuses on practical problems faced by individuals, small teams, and small businesses, with tools that are easy to understand and adopt gradually.
+### Our Principles
 
-I prioritize a low learning curve, lightweight architecture, practical usability, cost awareness, modular design, maintainability, and continuous improvement. The scope should fit the problem and the team's capacity to maintain it.
+- **Right-sized Features** — Focus on what users actually need.
+- **Lightweight by Design** — Reduce unnecessary complexity.
+- **Sustainable Cost** — Balance financial, time, and operational resources.
+- **Accessible Design** — Lower learning and adoption barriers.
+- **Engineering Integrity** — Prioritize reliability, security, and maintainability.
+- **Modular Solutions** — Enable gradual adoption according to actual needs.
 
-Where sustainable, tools can be offered free of charge. Infrastructure, third-party APIs, and ongoing maintenance still shape what can be made available.
+## How We Work
 
-[Explore bits. lab](https://www.sylviamotor.com/bits-lab/index.html)
+**Product Builder × Engineering Partner**
 
-## Selected Products
+| Role | Responsibilities |
+|---|---|
+| Product Builder | Product strategy, requirements, UI/UX, prototyping, development, and product validation |
+| Engineering Partner | Software engineering, system architecture, technical integration, code review, and engineering quality oversight |
 
-### MOVE
+Our collaborative model combines product thinking with engineering expertise, balancing practical usability and technical quality.
 
-**Mobility Planning / Travel Decision Support · Public Beta**
+bits. lab is primarily driven by independent exploration, practical problem-solving, and continuous learning rather than commercial operation.
 
-**Problem:** Route guidance alone leaves travelers checking separate sources for road conditions, supplies, and parking before departure.
+We remain open to meaningful collaboration, product adoption, technical exchange, and integration opportunities.
 
-**Solution:** MOVE brings trip information into one planning flow, starting with car, large motorcycle, or scooter mode. Its public beta covers destination search, route planning, road-condition awareness, and discovery of fuel, restroom, and rest-stop options through a mobile-first experience.
+## Lightweight Digital Transformation
 
-Destination parking planning is also presented in the public beta: users can review vehicle-specific candidates and add a selected parking stop to the trip. Coverage is incomplete, parking data does not represent live availability, and large-motorcycle candidates distinguish confirmed options from those requiring verification.
+We explore practical digital solutions for small businesses, retail stores, independent studios, and small teams.
 
-**Design principles:** Start with the vehicle type so routes, supply stops, and parking choices reflect different travel needs. Reduce the effort of checking multiple platforms before leaving.
+| Application | Product |
+|---|---|
+| Mobility and travel planning | MOVE |
+| Daily tasks, delegation, and reminders | OWE |
+| Personal and team scheduling | SHIFT Roster |
+| Shared calendars and collaboration | SHIFT Together |
+| Retail product and inventory management | GEMO |
+| Retail promotion calculations | DEAL |
 
-**My role:** Product concept, mobility workflow design, feature planning, UX design, testing, and validation.
-
-[Product overview](https://www.sylviamotor.com/bits-lab/originals/move.html)
-
-### OWE 待辦醬
-
-**Collaborative Task Management · Public Beta**
-
-**Problem:** Requests sent through chat can leave it unclear whether someone has accepted a task, what needs a reminder, or whether the work is complete.
-
-**Solution:** OWE turns everyday requests into trackable tasks within a LINE-based mobile workspace. It brings together personal tasks, friend-to-friend assignments, acceptance and completion, status tracking, and reminders.
-
-**Design principles:** Fit task management into familiar communication habits. Keep creation simple, distinguish sending from accepting, show clear assignment feedback, and place reminders in context with as few actions as practical. Recurring follow-ups require the recipient's consent.
-
-**Parrot（鸚鵡醬）** is OWE's built-in reminder module, not a separate product.
-
-**My role:** Product planning, task workflow architecture, LINE experience design, feature prioritization, and acceptance testing.
-
-[Product overview and guide](https://www.sylviamotor.com/bits-lab/originals/owe.html)
-
-### SHIFT
-
-**Lightweight Scheduling & Shift Management · Planned**
-
-**Problem:** Schedules scattered across paper, photos, spreadsheets, and chat are difficult to find, update, and share.
-
-**Planned solution:** Personal schedules and team shift management, with spreadsheet import, image-based schedule import with review, schedule sharing, and permission-based access. All of these capabilities are planned; SHIFT is not a publicly available scheduling service.
-
-**Design principles:** Build on familiar scheduling habits. Let people gradually improve how they look up and share schedules while continuing to work with existing spreadsheets or paper records.
-
-**My role:** Product concept, workflow analysis, scheduling logic, UX planning, and requirements definition.
-
-[Product overview](https://www.sylviamotor.com/bits-lab/originals/shift.html)
-
-### GEMO
-
-**Inventory & Product Information Management · Restricted / Modular Access Planned**
-
-**Problem:** Product details, inventory records, and stocktaking work can be spread across separate records, making retail operations harder to manage.
-
-**Solution direction:** A product-centered workflow for product information, QR code lookup, inventory tracking, stocktaking, and product status management.
-
-**Design principles:** Start with real retail needs around product identification, lookup, and stocktaking. Keep the structure modular so it can extend beyond jewelry to other retail and inventory contexts.
-
-**My role:** Operational problem discovery, product requirements, inventory workflow design, system planning, and acceptance criteria.
-
-**Access:** The full system is not open to the public. Limited access through selected modules is planned.
-
-[Product overview](https://www.sylviamotor.com/bits-lab/originals/index.html#gemo-details)
-
-### TEMO
-
-**Team Workspace & Operational Coordination · Restricted / Modular Access Planned**
-
-**Problem:** Small teams switch between platforms to keep track of work, information, and coordination, leaving the working context fragmented.
-
-**Solution direction:** A lightweight team workspace for operational coordination, workflow organization, centralized information, and modular team tools.
-
-**Design principles:** Focus on the collaboration a small team actually needs. Keep operations clear, interactions simple, and maintenance manageable, with modules that can grow as needs change.
-
-**My role:** Product strategy, team workflow architecture, information architecture, feature prioritization, and UX planning.
-
-**Access:** The full system is not open to the public. Limited access through selected modules is planned.
-
-[Product overview](https://www.sylviamotor.com/bits-lab/originals/index.html#temo-details)
-
-## How I Build Products
-
-**Discover → Define → Design → Build → Verify → Iterate**
-
-1. **Discover:** Identify real-world operational problems.
-2. **Define:** Translate problems into requirements, priorities, and acceptance criteria.
-3. **Design:** Plan workflows, information architecture, and user interactions.
-4. **Build:** Coordinate implementation through engineering collaboration and development tools.
-5. **Verify:** Review functionality, usability, reliability, and expected behavior.
-6. **Iterate:** Use testing results and user feedback to guide the next improvements.
-
-## Shared Infrastructure
-
-**Notification Hub · Shared Infrastructure**  
-Shared notification infrastructure supporting product workflows, rather than a standalone public product.
+Rather than requiring organizations to adopt comprehensive enterprise systems, we explore modular solutions that can be introduced according to actual operational needs and product readiness.
 
 ## Brand Ecosystem
 
-**SYLBIE** is the parent brand of three peer brands:
-
 | Brand | Focus |
-| --- | --- |
+|---|---|
 | Sylvia Motor | Automotive & Mobility Media |
 | SYLBIE Studio | Brand Strategy & Integrated Marketing |
-| bits. lab | Lightweight Digital Tools & Workflow Solutions |
+| bits. lab | Independent Product Lab & Right-sized Software |
 
-MOVE, OWE, SHIFT, GEMO, and TEMO belong to **bits. lab**. MOVE also collaborates with **Sylvia Motor** on cross-brand promotion.
+## Links
 
-My work in automotive media and small-team operations provides everyday contexts for discovering problems and shaping these tools.
-
-## Contact & Links
-
-- [SYLBIE](https://www.sylviamotor.com/bits-lab/sylbie)
-- [bits. lab](https://www.sylviamotor.com/bits-lab/index.html)
+- [bits. lab](https://bits-lab.sylviamotor.com/)
+- [Our Story](https://bits-lab.sylviamotor.com/#story)
 - [Sylvia Motor](https://www.sylviamotor.com/)
