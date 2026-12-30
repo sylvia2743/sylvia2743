@@ -24,6 +24,17 @@
 
 My work focuses on identifying operational friction, translating real-world needs into product requirements, and building lightweight digital solutions that balance functionality, usability, cost, and maintainability.
 
+## 🚀 正在做的產品
+
+- **MOVE 出門情報** — 路線、抵達時間、天氣、路況與沿途補給，汽車／大型重機／機車都能用  
+  https://move.sylviamotor.com/
+- **PageKit Go 網站管家** — 快速套範本、不用學程式，做完全屬於自己的網站  
+  https://page-kit.site/
+- **SHIFT GO! 快看班表** — 個人與團隊班表，手機加入主畫面就能看  
+  https://shift.sylviamotor.com/
+
+更多介紹在 bits. lab：https://bits-lab.sylviamotor.com/
+
 ## 🌱 What I Do
 
 I focus on lightweight digital products, practical workflow solutions, and independent side projects.
